@@ -1,11 +1,10 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Levelz Hair cutz | Guelph, ON</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Corrección de la URL de AOS JS y CSS -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -59,7 +58,7 @@
             transform: scale(1.1);
         }
 
-        /* Barra de desplazamiento personalizada */
+        /* Custom scrollbar */
         ::-webkit-scrollbar {
             width: 6px;
         }
@@ -74,37 +73,37 @@
 </head>
 <body>
 
-    <!-- Navegación -->
+    <!-- Navigation -->
     <nav class="fixed top-0 w-full z-50 nav-blur border-b border-gray-200">
         <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
             <div class="text-xl font-serif font-bold tracking-widest uppercase">
                 Levelz<span class="text-gold">Barbershop</span>
             </div>
             <div class="hidden md:flex space-x-8 font-medium text-sm tracking-tight">
-                <a href="#home" class="hover:text-gold transition-colors">Inicio</a>
-                <a href="#gallery" class="hover:text-gold transition-colors">Galería</a>
-                <a href="#services" class="hover:text-gold transition-colors">Servicios</a>
-                <a href="#contact" class="hover:text-gold transition-colors">Contacto</a>
+                <a href="#home" class="hover:text-gold transition-colors">Home</a>
+                <a href="#gallery" class="hover:text-gold transition-colors">Gallery</a>
+                <a href="#services" class="hover:text-gold transition-colors">Services</a>
+                <a href="#contact" class="hover:text-gold transition-colors">Contact</a>
             </div>
             <a href="tel:+12262466395" class="bg-dark text-white px-5 py-2.5 rounded-full text-xs font-bold tracking-widest hover:bg-gold transition-all">
-                LLAMAR AHORA
+                CALL NOW
             </a>
         </div>
     </nav>
 
-    <!-- Sección Hero -->
+    <!-- Hero Section -->
     <section id="home" class="relative h-screen flex items-center justify-center hero-gradient text-white pt-20">
         <div class="text-center px-6" data-aos="fade-up" data-aos-duration="1000">
-            <span class="uppercase tracking-[0.3em] text-sm mb-4 block text-gold font-semibold">El mejor corte de Guelph</span>
+            <span class="uppercase tracking-[0.3em] text-sm mb-4 block text-gold font-semibold">Guelph's Premier Cut</span>
             <h1 class="text-5xl md:text-8xl font-bold mb-6 leading-tight">
-                Eleva Tu <br> Estilo
+                Level Up Your <br> Style
             </h1>
             <p class="max-w-lg mx-auto text-gray-200 mb-10 text-lg font-light leading-relaxed">
-                Grooming experto y cortes modernos en nuestra nueva ubicación de Carden Street. Siempre aceptamos clientes sin cita (Walk-ins).
+                Expert grooming and modern cuts at our Carden Street location. Walk-ins are always welcome.
             </p>
             <div class="flex flex-col md:flex-row gap-4 justify-center">
                 <a href="#contact" class="cta-button bg-gold text-white px-10 py-4 rounded-full font-bold tracking-widest hover:brightness-110 shadow-xl">
-                    RESERVAR CITA
+                    BOOK APPOINTMENT
                 </a>
             </div>
         </div>
@@ -115,38 +114,38 @@
         </div>
     </section>
 
-    <!-- Sección Galería -->
+    <!-- Gallery Section -->
     <section id="gallery" class="py-24 px-6 max-w-7xl mx-auto">
         <div class="text-center mb-16" data-aos="fade-up">
-            <span class="text-gold uppercase tracking-widest text-sm font-bold">Catálogo</span>
-            <h2 class="text-4xl md:text-5xl font-bold mt-2">Nuestros Estilos</h2>
+            <span class="text-gold uppercase tracking-widest text-sm font-bold">Lookbook</span>
+            <h2 class="text-4xl md:text-5xl font-bold mt-2">Signature Styles</h2>
             <div class="w-24 h-1 bg-gold mx-auto mt-4"></div>
         </div>
         
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             <div class="gallery-item relative group" data-aos="fade-up" data-aos-delay="100">
-                <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?q=80&w=1974&auto=format&fit=crop" alt="Corte Moderno" class="w-full h-[400px] object-cover">
+                <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?q=80&w=1974&auto=format&fit=crop" alt="Modern Cut" class="w-full h-[400px] object-cover">
                 <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
                     <div class="text-white">
-                        <p class="text-gold font-bold uppercase tracking-widest text-xs mb-1">Corte</p>
-                        <h3 class="text-2xl font-serif">Fade Moderno con Textura</h3>
+                        <p class="text-gold font-bold uppercase tracking-widest text-xs mb-1">Cutting</p>
+                        <h3 class="text-2xl font-serif">Textured Modern Fade</h3>
                     </div>
                 </div>
             </div>
             <div class="gallery-item relative group" data-aos="fade-up" data-aos-delay="200">
-                <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?q=80&w=1974&auto=format&fit=crop" alt="Estilo Clásico" class="w-full h-[400px] object-cover">
+                <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?q=80&w=1974&auto=format&fit=crop" alt="Classic Style" class="w-full h-[400px] object-cover">
                 <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
                     <div class="text-white">
-                        <p class="text-gold font-bold uppercase tracking-widest text-xs mb-1">Clásico</p>
-                        <h3 class="text-2xl font-serif">Perfilado Signature</h3>
+                        <p class="text-gold font-bold uppercase tracking-widest text-xs mb-1">Classic</p>
+                        <h3 class="text-2xl font-serif">Signature Edge Up</h3>
                     </div>
                 </div>
             </div>
             <div class="gallery-item relative group" data-aos="fade-up" data-aos-delay="300">
-                <img src="https://images.unsplash.com/photo-1620331311520-246422fd82f9?q=80&w=1974&auto=format&fit=crop" alt="Estilo de Precisión" class="w-full h-[400px] object-cover">
+                <img src="https://images.unsplash.com/photo-1620331311520-246422fd82f9?q=80&w=1974&auto=format&fit=crop" alt="Precision Style" class="w-full h-[400px] object-cover">
                 <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
                     <div class="text-white">
-                        <p class="text-gold font-bold uppercase tracking-widest text-xs mb-1">Precisión</p>
+                        <p class="text-gold font-bold uppercase tracking-widest text-xs mb-1">Precision</p>
                         <h3 class="text-2xl font-serif">Sharp Taper Fade</h3>
                     </div>
                 </div>
@@ -154,53 +153,53 @@
         </div>
     </section>
 
-    <!-- Sección Sobre Nosotros -->
+    <!-- About Section -->
     <section class="py-24 px-6 bg-white overflow-hidden">
         <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
             <div class="relative" data-aos="fade-right">
-                <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?q=80&w=2070&auto=format&fit=crop" alt="Interior del estudio" class="rounded-2xl shadow-2xl grayscale hover:grayscale-0 transition-all duration-700">
+                <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?q=80&w=2070&auto=format&fit=crop" alt="Studio interior" class="rounded-2xl shadow-2xl grayscale hover:grayscale-0 transition-all duration-700">
                 <div class="absolute -bottom-6 -right-6 bg-gold p-8 rounded-2xl hidden md:block">
-                    <p class="text-white font-serif text-2xl italic">"Sin cita previa"</p>
+                    <p class="text-white font-serif text-2xl italic">"Walk-Ins Welcome"</p>
                 </div>
             </div>
             <div data-aos="fade-left">
-                <h2 class="text-4xl md:text-5xl font-bold mb-8 leading-tight text-dark">Cortes Premium <br> En el corazón de Guelph</h2>
+                <h2 class="text-4xl md:text-5xl font-bold mb-8 leading-tight text-dark">Premium Cuts <br> In The Heart of Guelph</h2>
                 <p class="text-gray-600 mb-8 leading-relaxed text-lg">
-                    Ubicados en 62 Carden St, Levelz Barbershop trae el cuidado de alta gama a la comunidad. Valoramos tu tiempo, por eso aceptamos <strong>Walk-Ins</strong> (sin cita) además de <strong>Citas programadas</strong>.
+                    Located at 62 Carden St, Levelz Barbershop brings high-end grooming to the community. We value your time, which is why we welcome <strong>Walk-Ins</strong> as well as <strong>Appointments</strong>.
                 </p>
                 <ul class="space-y-4 mb-10">
                     <li class="flex items-center space-x-3">
                         <span class="w-2 h-2 bg-gold rounded-full"></span>
-                        <span class="font-medium text-gray-800">Nueva Ubicación: 62 Carden St</span>
+                        <span class="font-medium text-gray-800">Location: 62 Carden St</span>
                     </li>
                     <li class="flex items-center space-x-3">
                         <span class="w-2 h-2 bg-gold rounded-full"></span>
-                        <span class="font-medium text-gray-800">Walk-Ins y Citas</span>
+                        <span class="font-medium text-gray-800">Walk-Ins & Appointments</span>
                     </li>
                     <li class="flex items-center space-x-3">
                         <span class="w-2 h-2 bg-gold rounded-full"></span>
-                        <span class="font-medium text-gray-800">Expertos en Fades y Barba</span>
+                        <span class="font-medium text-gray-800">Fade & Beard Specialists</span>
                     </li>
                 </ul>
             </div>
         </div>
     </section>
 
-    <!-- Sección Contacto -->
+    <!-- Contact Section -->
     <section id="contact" class="py-24 bg-white overflow-hidden">
         <div class="max-w-7xl mx-auto px-6">
             <div class="grid md:grid-cols-2 gap-12 bg-cream rounded-[2rem] shadow-2xl overflow-hidden">
                 <div class="p-12 md:p-20" data-aos="fade-up">
-                    <h2 class="text-4xl font-bold mb-8">Contáctanos</h2>
-                    <p class="text-gold font-bold uppercase tracking-widest text-sm mb-6">Aceptamos Walk-Ins y Citas</p>
+                    <h2 class="text-4xl font-bold mb-8">Contact Us</h2>
+                    <p class="text-gold font-bold uppercase tracking-widest text-sm mb-6">Walk-Ins & Appointments Welcome</p>
                     <div class="space-y-8 mb-12">
                         <div class="flex items-start space-x-4">
                             <div class="mt-1 text-gold">
                                 <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
                             </div>
                             <div>
-                                <h4 class="font-bold text-gray-900">Dirección</h4>
-                                <p class="text-gray-600">62 Carden St<br>Guelph, ON N1H 3A2, Canadá</p>
+                                <h4 class="font-bold text-gray-900">Address</h4>
+                                <p class="text-gray-600">62 Carden St<br>Guelph, ON N1H 3A2, Canada</p>
                             </div>
                         </div>
                         <div class="flex items-start space-x-4">
@@ -208,16 +207,16 @@
                                 <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 004.815 4.815l.773-1.548a1 1 0 011.06-.539l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path></svg>
                             </div>
                             <div>
-                                <h4 class="font-bold text-gray-900">Teléfono</h4>
+                                <h4 class="font-bold text-gray-900">Phone</h4>
                                 <a href="tel:+12262466395" class="text-gray-600 hover:text-gold transition-colors font-medium text-lg">+1 226-246-6395</a>
                             </div>
                         </div>
                     </div>
                     <div class="flex flex-col gap-4">
                         <a href="tel:+12262466395" class="inline-block bg-dark text-white px-12 py-5 rounded-full font-bold tracking-widest hover:bg-gold transition-all w-full text-center md:w-auto">
-                            LLAMAR PARA RESERVAR
+                            CALL TO BOOK
                         </a>
-                        <p class="text-xs text-gray-400 italic">¿Sin cita? No hay problema. Aceptamos walk-ins todos los días.</p>
+                        <p class="text-xs text-gray-400 italic">No appointment? No problem. We accept walk-ins daily.</p>
                     </div>
                 </div>
                 <div class="h-[400px] md:h-auto bg-gray-200">
@@ -236,11 +235,11 @@
                 Levelz<span class="text-gold">Barbershop</span>
             </div>
             <p class="text-gray-500 text-sm mb-4">62 Carden St, Guelph, ON</p>
-            <p class="text-gray-500 text-sm mb-8">© 2024 Levelz Hair cutz. Todos los derechos reservados.</p>
+            <p class="text-gray-500 text-sm mb-8">© 2024 Levelz Hair cutz. All rights reserved.</p>
         </div>
     </footer>
 
-    <!-- Botón flotante móvil -->
+    <!-- Mobile Sticky Call Button -->
     <div class="md:hidden fixed bottom-6 right-6 z-50">
         <a href="tel:+12262466395" class="flex items-center justify-center w-16 h-16 bg-gold text-white rounded-full shadow-2xl animate-pulse">
             <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 004.815 4.815l.773-1.548a1 1 0 011.06-.539l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path></svg>
@@ -248,7 +247,7 @@
     </div>
 
     <script>
-        // Inicializar AOS después de cargar el DOM
+        // Initialize AOS after DOM load
         window.addEventListener('load', function() {
             if (typeof AOS !== 'undefined') {
                 AOS.init({
